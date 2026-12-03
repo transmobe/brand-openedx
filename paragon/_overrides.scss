@@ -504,3 +504,8 @@ header.border-bottom {
   display: inline !important;
   text-decoration: underline;
 }
+// One Rise package per module, so hide Open edX's page-to-page buttons
+.unit-navigation,
+.top-unit-navigation {
+  display: none !important;
+}

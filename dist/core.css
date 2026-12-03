@@ -9396,3 +9396,7 @@ p > [data-paragon-theme-variant=dark] a.muted-link[href]:not(.btn):hover, [data-
   display: inline !important;
   text-decoration: underline;
 }
+.unit-navigation,
+.top-unit-navigation {
+  display: none !important;
+}
