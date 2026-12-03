@@ -499,3 +499,8 @@ header.border-bottom {
 
 // Including dark theme
 @import "./dark";
+// Sign-up page: show the Terms and Privacy links in the agreement sentence
+#root #honor-code a {
+  display: inline !important;
+  text-decoration: underline;
+}

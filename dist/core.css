@@ -9392,3 +9392,7 @@ p > [data-paragon-theme-variant=dark] a.muted-link[href]:not(.btn):hover, [data-
   color: var(--pgn-color-text-base) !important;
   background: var(--pgn-color-body-bg) !important;
 }
+#root #honor-code a {
+  display: inline !important;
+  text-decoration: underline;
+}
