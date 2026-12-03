@@ -9400,3 +9400,13 @@ p > [data-paragon-theme-variant=dark] a.muted-link[href]:not(.btn):hover, [data-
 .top-unit-navigation {
   display: none !important;
 }
+.main-nav {
+  display: none !important;
+}
+.sidebar-column {
+  display: none !important;
+}
+.course-list-column {
+  flex: 0 0 100% !important;
+  max-width: 100% !important;
+}

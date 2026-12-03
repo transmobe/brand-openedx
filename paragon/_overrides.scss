@@ -509,3 +509,16 @@ header.border-bottom {
 .top-unit-navigation {
   display: none !important;
 }
+// One-course platform: hide the header menu (Courses, Discover New)
+.main-nav {
+  display: none !important;
+}
+
+// Learner dashboard: no "Looking for a new challenge?" panel; course card uses the full width
+.sidebar-column {
+  display: none !important;
+}
+.course-list-column {
+  flex: 0 0 100% !important;
+  max-width: 100% !important;
+}
